@@ -1,3 +1,11 @@
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQRW10NlVMVzBBNmhBTVM1czBuYWFwZHJ0cmpOUnotRg@servermood.abolithenis.ir:1080#%F0%9F%87%B5%F0%9F%87%B1%20A2%20papa%20157013
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.188.109.188:22224?encryption=none&security=none&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20A2%20papa%20157012
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.188.109.188:22223?encryption=none&security=none&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20A2%20papa%20157011
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.188.109.188:22222?encryption=none&security=none&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20A2%20papa%20157010
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuS2pvWWdyOHZDTXZ5VDNBWlRvUFcyWGtmdFkxNjVCdw%3D%3D@45.67.136.129:1080#%F0%9F%87%B3%F0%9F%87%B1%20A2%20papa%20157009
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M%3D@158.173.20.171:443#%F0%9F%87%B3%F0%9F%87%B1%20A2%20papa%20157008
+vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.2:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#%F0%9F%87%AB%F0%9F%87%B7%20A1%20papa%20156075
+ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@57.131.27.21:8388#%F0%9F%87%AE%F0%9F%87%B9%20C%20papa%20149682
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0%3D@18.134.252.87:443#%F0%9F%87%AC%F0%9F%87%A7%20A2%20papa%20156961
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0%3D@8.211.56.24:443#%F0%9F%87%A9%F0%9F%87%AA%20A2%20papa%20156960
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@149.40.57.135:19999#%F0%9F%87%BA%F0%9F%87%B8%20A2%20papa%20156959
@@ -10,7 +18,6 @@ vless://a6537436-d470-4571-a4d7-b6460e5f51d6@dl.tak1.uploadeliasiran01.ir:8443?s
 vless://f292f543-0e0c-4e36-9b38-970c50dac445@159.194.197.39:8443?sni=v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com&type=grpc&serviceName=v17-bebebera-globalinetforallalwaysandneverbanyoubelieveme-com&fp=chrome&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20C%20papa%20155521
 vmess://eyJ2IjoiMiIsInBzIjoi8J+Hq/Cfh7cgQyBwYXBhIDE1NTQ5OCIsImFkZCI6Im0uY25tamluLm5ldCIsInBvcnQiOjE2NjIyLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwidGxzIjoiIiwiaWQiOiJiNDlhZjhjOS0wY2YxLTQyMTItOGVkOC0zNWI3MGQ5ZjJjZjQiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJob3N0IjoiMzQxNmNiZTU3YjdjNTI3MzM3MjE4NTlkNGUyM2JlMzkubW9iZ3NsYi50YmNhY2hlLmNvbSIsInBhdGgiOiIvIn0=
 vmess://eyJhZGQiOiIxNzIuMTExLjM2LjI1MyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiLwn4e68J+HuCBDIHBhcGEgMTU0NDI3Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@57.131.27.21:8388#%F0%9F%87%AE%F0%9F%87%B9%20C%20papa%20149682
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyOVpaWFZhMzR4N3NDNDh3OUZLUTU0VUtIaUpKR1RWZ0tGcHBCUmd2aUxyVkNBWVZWeUtaZEQzb2JicGpDeWszMVY1YjJHMmQ3eHpxbWFQQkZkY2hlQ1ZCOVVRNFpnaEY=@156.67.120.205:51628#%F0%9F%87%A9%F0%9F%87%AA%20C%20papa%20149687
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.47:19999#%F0%9F%87%B8%F0%9F%87%AC%20C%20papa%20149715
 ss://YWVzLTI1Ni1nY206Y2RCSURWNDJEQ3duZklO@51.79.85.185:8118#%F0%9F%87%A8%F0%9F%87%A6%20C%20papa%20149766
@@ -413,7 +420,6 @@ ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.12.127:445#%F0%9F%87%A8%F0%9F%8
 vless://cfa7fab8-9aef-4291-b4a2-9b0fd464457a@185.134.203.106:443?&security=reality&flow=xtls-rprx-vision&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&fp=firefox&sni=1.3.3.7&type=tcp&headerType=none&host=1.3.3.7&path=%2F#%F0%9F%87%A9%F0%9F%87%AA%20C%20papa%20156768
 vless://bba95b1f-f48c-454b-897b-a6c6bc307df1@172.67.74.177:2083?sni=edge.yzkvm.top&type=ws&host=edge.yzkvm.top&path=/fp=chrome&security=tls#%F0%9F%8C%90%20C%20papa%20156767
 vless://a1de0630-5786-48a0-84f6-dc6f2de10d6d@213.111.177.107:443?allowInsecure=1&sni=vlso5.1d.mom&type=ws&host=vlso5.1d.mom&path=/fp=chrome&security=tls#%F0%9F%87%A8%F0%9F%87%BE%20C%20papa%20156766
-vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.2:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#%F0%9F%87%AB%F0%9F%87%B7%20A1%20papa%20156075
 vmess://eyJ2IjoiMiIsInBzIjoi8J+Hr/Cfh7UgQyBwYXBhIDE1NTY3MSIsImFkZCI6IjExNi4yMDYuOTIuMTgwIiwicG9ydCI6IjQ0MyIsInR5cGUiOiJub25lIiwiaWQiOiJhN2UyNjU0NS0wZmI4LTRkNTAtOTRiYy0zNzQwZDU3YTMzZTgiLCJhaWQiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJob3N0IjoiIiwidGxzIjoiIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=
 vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@ww3.levikogjgfdd.ir:443?security=reality&type=tcp&packetEncoding=xudp&sni=passport.yandex.ru&fp=chrome&flow=xtls-rprx-vision&sid=e6&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0#%F0%9F%87%AB%F0%9F%87%B7%20C%20papa%20155228
 vless://989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf@www.gov.se:8080?sni=www.gov.se&type=ws&host=sdf23g-billowing-moon-348e.mzm468gc.workers.dev&path=/#%F0%9F%8C%90%20C%20papa%20149679
@@ -992,9 +998,3 @@ vless://95638429-7a95-43dc-02cb-3a3379431817@game.celvixo.ir:2087?encryption=non
 vless://1f61ccc1-cd38-49cd-97aa-a71771433976@cctvhikvision.center:2052?path=api-v1&security=&encryption=none&host=uwu.blueknightnet.qzz.io&type=ws#%F0%9F%8C%90%20A2%20papa%20156265
 vless://c330e6ef-9568-4a3c-841b-e7a934b1e063@23.191.200.207:443?encryption=none&flow=xtls-rprx-vision&type=raw&headerType=none&security=reality&fp=firefox&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI&sni=dl.google.com#%F0%9F%87%BA%F0%9F%87%B8%20A2%20papa%20156263
 vless://4dc2ee98-b5b7-4aeb-ab95-fcefa87856ee@23.191.200.207:443?encryption=none&flow=xtls-rprx-vision&type=raw&headerType=none&security=reality&fp=firefox&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI&sni=dl.google.com#%F0%9F%87%BA%F0%9F%87%B8%20A2%20papa%20156262
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.60.79.191:22222?encryption=none&security=none&type=tcp#%F0%9F%87%AC%F0%9F%87%A7%20A2%20papa%20156261
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.60.79.191:22223?encryption=none&security=none&type=tcp#%F0%9F%87%AC%F0%9F%87%A7%20A2%20papa%20156260
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.60.79.191:22224?encryption=none&security=none&type=tcp#%F0%9F%87%AC%F0%9F%87%A7%20A2%20papa%20156259
-wireguard://GLQN%2B7tr7KOghU1v4tBhIyBwLwRzJy2C0qQ%2BBwxfAG0%3D@162.159.195.8:908?address=172.16.0.2%2F32&reserved=213%2C65%2C234&publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&mtu=1280&keepalive=5&wnoise=random&wnoisecount=5&wnoisedelay=2-5&wpayloadsize=5-10#%F0%9F%8C%90%20A2%20papa%20156258
-vless://4b1f802a-1004-4ab1-8f8a-a44c0cb70f87@de1.0a0.uk:443?security=reality&encryption=none&pbk=rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=d7f53772804d2cd0#%F0%9F%87%A9%F0%9F%87%AA%20A2%20papa%20156222
-vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTgwMDAsInBzIjoi8J+HuvCfh7ggQTEgcGFwYSAxNTYyNDkiLCJzY3kiOiJhZXMtMTI4LWdjbSIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJuYW1lIjoi4pyFIHQubWUvYmlnQVZQTiDYp9uM2LHYp9mGINii2LLYp9ivIPCfkZEifQ==
