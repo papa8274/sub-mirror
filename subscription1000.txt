@@ -1,6 +1,11 @@
+vless://d8235de7-84c7-4454-b333-4d854c393929@www.visa.com.sg:8880?&security=false&fp=chrome&type=ws&headerType=none&host=fragrant-butterfly-3e76.387.workers.dev&path=%2Fpyip%3DProxyIP.US.CMLiussss.net#%F0%9F%8C%90%20A1%20papa%20164232
+vless://cdb7fa1d-6e7a-467c-da9c-da363c7bf779@panel.apexkey.store:2053?encryption=none&security=reality&type=tcp&sni=www.cloudflare.com&fp=chrome&pbk=DEFJSLdILrvauMpwtpvFZddadpt3rNtv03Dui2EkmRk&sid=68#%F0%9F%87%BA%F0%9F%87%B8%20A1%20papa%20164231
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpieGF0RnYwV1ZXNTlIZ0RuWjJpSkdNSGRYYXd6VC1GSA@107.161.174.215:2089#%F0%9F%87%B9%F0%9F%87%B7%20A1%20papa%20164230
+ss://YWVzLTI1Ni1nY206bEdxczk1UWtGSG8yTlY@15.204.246.111:5498#%F0%9F%87%BA%F0%9F%87%B8%20A1%20papa%20164229
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.74:19999#%F0%9F%87%B8%F0%9F%87%AC%20C%20papa%20164226
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.132:8080#%F0%9F%87%B3%F0%9F%87%B1%20A2%20papa%20164203
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#%F0%9F%87%AE%F0%9F%87%B9%20C%20papa%20164228
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.213:8080#%F0%9F%87%AC%F0%9F%87%A7%20C%20papa%20164227
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.74:19999#%F0%9F%87%B8%F0%9F%87%AC%20C%20papa%20164226
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.47:19999#%F0%9F%87%B8%F0%9F%87%AC%20C%20papa%20164225
 trojan://ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs@5.222.50.86:443?allowInsecure=0&sni=5.222.50.86&alpn=http/1.1&type=ws&path=/connect/c793b4d749868ce5ebc23da06570f20e#%F0%9F%87%AB%F0%9F%87%AE%20C%20papa%20164224
 vmess://eyJ2IjoiMiIsInBzIjoi8J+MkCBDIHBhcGEgMTY0MjIzIiwiYWRkIjoidWswMWEuYW55Y28udmlwIiwicG9ydCI6NDQzLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjkyNDJkZGIzLTRiNWMtNDUxZS04OTBhLTdkNzI5NGEyOGY4ZiIsInNuaSI6InVrMDFhLmFueWNvLnZpcCIsInNraXAtY2VydC12ZXJpZnkiOnRydWUsImhvc3QiOiJ3d3cuYmluZy5jb20iLCJwYXRoIjoiL2NjTFMvZnNsZHNlXzE5Mi5tM3U4In0=
@@ -11,7 +16,6 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vless://50a87e21-f0e2-4b53-a787-91adfe748f63@144.31.166.72:443?sni=gemsubbgem.world&type=tcp&fp=firefox&pbk=6PJlXT9xrgJP8RXfhpWDMKPh4eqGt_IZmenc_a6v0gg&headerType=none&security=reality&encryption=none&flow=xtls-rprx-vision#%F0%9F%87%A9%F0%9F%87%AA%20A2%20papa%20164206
 vless://8d425d5f-d958-5733-aa62-d65a75ce593c@113.20.5.153:443?flow=xtls-rprx-vision&security=reality&sni=d.bsbb.cc&fp=firefox&pbk=Dvsg3U5Y-4WA3J4mKLAs8azAnUeJYgwC3u6ydyiCXzQ&sid=d6c90c927056fa89&encryption=none&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20A2%20papa%20164205
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.0.168:5555#%F0%9F%87%AF%F0%9F%87%B5%20A2%20papa%20164204
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.132:8080#%F0%9F%87%B3%F0%9F%87%B1%20A2%20papa%20164203
 ss://YWVzLTI1Ni1nY206WEtGS2wyclVMaklwNzQ@15.204.247.175:8008#%F0%9F%87%BA%F0%9F%87%B8%20A2%20papa%20164202
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.121.43.231:19999#%F0%9F%87%BA%F0%9F%87%B8%20A2%20papa%20164201
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp4TXJxNldVYnFGVzBjWXB4clg0dlNYSFNtVjZQdXJSVg@94.130.148.115:1202#%F0%9F%87%A9%F0%9F%87%AA%20A2%20papa%20164200
@@ -994,7 +998,3 @@ vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?security=reality
 vless://3c5b6bd3-8f4e-4ffe-a47d-361cd1b537f9@welovefoxy.ir:27418?security=reality&encryption=none&pbk=NK6XDLgB4fTDPA0MrAbMO1lI-abil9GMoVwonnzW5U8&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=safari&spx=%2F35827cd13ad25a6&type=tcp&flow=xtls-rprx-vision&sni=www.sony.de&sid=ec#%F0%9F%87%A9%F0%9F%87%AA%20A1%20papa%20163410
 vless://40af2e3c-2db0-45fe-9612-f05a76b1cafd@194.146.223.27:443?mode=auto&path=%2Fx7k2m9qa&security=reality&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs&fp=firefox&type=xhttp&sni=www.hornbach.de&sid=916f4eab#%F0%9F%87%AA%F0%9F%87%B8%20A2%20papa%20163225
 vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@de-fra-2.opentun.net:8443?mode=gun&security=reality&encryption=none&authority=www.bing.com&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&fp=chrome&spx=%2F&type=grpc&serviceName=opentun-grpc&sni=www.bing.com&sid=be7988e8#%F0%9F%87%AC%F0%9F%87%A7%20A1%20papa%20163415
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?path=%2Flv&security=tls&alpn=h2&encryption=none&fp=firefox&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#%F0%9F%87%B8%F0%9F%87%A8%20A1%20papa%20163379
-vless://743aa979-b073-4884-a4fb-a67ad7683d25@217.11.164.195:443?security=reality&sni=8cb1f8g.pl5.hopnode.icu&fp=firefox&pbk=rUieohAZhBAPoON4i4OIOZiJexdEZfQEIaq5uDc7nH0&sid=fc88b09e96dd89ad&type=grpc&serviceName=b5211231c2f7&encryption=none#%F0%9F%87%AC%F0%9F%87%AA%20A1%20papa%20163416
-vless://fb57976e-6bdf-4382-a0d7-8da0aa2c2d0f@uk.menzyla.ru:443?security=reality&encryption=none&pbk=HQZtEaAIlF-frbPcDo6tB4nZCbO4qBf2hOI89B65UEM&headerType=none&type=tcp&sni=uk.filezix.com&sid=dfed98d880ed9d00#%F0%9F%87%AC%F0%9F%87%A7%20A1%20papa%20163365
-vless://91fecfe5-2b9e-4f65-96a3-ba5fc816be51@no.krypton.info.tr:1111?encryption=mlkem768x25519plus.native.0rtt.6Sv4CZPHf__cSOcj5tOkpMKLPp2RtsOCNu7gyeNoxT4&security=none&type=xhttp&headerType=none&path=%2F&host=no.krypton.info.tr&mode=auto#%F0%9F%87%B3%F0%9F%87%B1%20A1%20papa%20163364
