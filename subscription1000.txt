@@ -1,3 +1,8 @@
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.83.1.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%AC%F0%9F%87%A7%20A1%20papa%20192999
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@147.90.31.25:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B3%F0%9F%87%B1%20A1%20papa%20192998
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.83.209.36:19999#%F0%9F%87%A8%F0%9F%87%AD%20A1%20papa%20192997
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.213.46:19999#%F0%9F%87%AC%F0%9F%87%A7%20A1%20papa%20192693
+vless://f45a9021-3ce4-419b-9c43-c1f1703ee168@grs2.camellora1.ir:80?encryption=mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM&security=none&type=tcp&headerType=http&path=%2Fapi%2Fv1%2Fstream&host=tgju.org#%F0%9F%87%A9%F0%9F%87%AA%20A1%20papa%20192707
 vless://215c11b8-6524-4398-9a9c-ebbd16313964@op.morafest.com:26507?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=op.morafest.com#%F0%9F%87%AE%F0%9F%87%B7%20A2%20papa%20192996
 vless://215c11b8-6524-4398-9a9c-ebbd16313964@op.morafest.com:26510?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=op.morafest.com#%F0%9F%87%AE%F0%9F%87%B7%20A2%20papa%20192995
 ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206RXUyWFJnRjJVSklZVzhXVXhuOVNwNUVFZ2J0aTJSODkyTFZQZW5HY2kybz06WG9QaUpWWXJlb3gxb0FjM3FZMjVZSU5heUxVWDJEcWFIMVIyb21NcHpZTT0=@5.57.38.7:36131#%F0%9F%87%AE%F0%9F%87%B7%20A2%20papa%20192994
@@ -249,7 +254,6 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.45.21.28:22224?encryption=none&s
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.45.21.28:22223?encryption=none&security=none&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20A2%20papa%20192851
 vless://e14a2bb2-bb30-4054-bb62-1a85b834ab7b@62.238.74.215:4030?security=&encryption=none&host=tgju.org&headerType=http&type=tcp#%F0%9F%87%AB%F0%9F%87%AE%20A1%20papa%20192808
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.9:19999#%F0%9F%87%AA%F0%9F%87%B8%20C%20papa%20191254
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.213.46:19999#%F0%9F%87%AC%F0%9F%87%A7%20A1%20papa%20192693
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.167.90:19999#%F0%9F%87%AC%F0%9F%87%A7%20A1%20papa%20192246
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.202.121:19999#%F0%9F%87%AC%F0%9F%87%A7%20A1%20papa%20191758
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.202.140:19999#%F0%9F%87%AC%F0%9F%87%A7%20A1%20papa%20189295
@@ -494,7 +498,6 @@ vless://d53edebe-179f-45a6-bab2-36938ce45d1c@62.60.144.67:8443?security=reality&
 vless://3ef6bee2-dfba-4f2f-8248-885178ac17e4@63.33.112.153:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3D5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=aws95-03d6.ir-learn.com#%F0%9F%87%AE%F0%9F%87%AA%20A1%20papa%20192710
 vless://06285b43-b428-4512-9e49-715154406d4a@45.141.119.66:443?security=reality&encryption=none&pbk=nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=swi-mws.msemse.ru&sid=eb13cdb2a5bce514&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#%F0%9F%87%B3%F0%9F%87%B1%20A1%20papa%20192709
 vless://47ac34ba-cbf3-42c0-8c36-8d43bab5df6a@47.254.173.61:443?security=reality&encryption=none&pbk=5i36yRZcBsvvqZgslhSdChRsbW-SVxwA4UEC-_5eKDc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=ed01ae834922b965&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#%F0%9F%87%A9%F0%9F%87%AA%20A1%20papa%20192708
-vless://f45a9021-3ce4-419b-9c43-c1f1703ee168@grs2.camellora1.ir:80?encryption=mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM&type=tcp&headerType=http&host=tgju.org&path=/api/v1/stream&security=none#%F0%9F%87%A9%F0%9F%87%AA%20A1%20papa%20192707
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6N0F6VXpnRWxJM0FkT0JkV3FBTFo4aVV6SkhTeEdIQngzbHIzTUgzMkNGaz0@108.129.248.177:443?type=tcp&headerType=none#%F0%9F%87%AE%F0%9F%87%AA%20A2%20papa%20192691
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.245.177.97:443?type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20A2%20papa%20192690
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@43.114.182.151:443?type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20A2%20papa%20192689
@@ -995,6 +998,3 @@ vless://f7fb58cc-dd38-437f-8186-c87f9d91c243@723670t.de25.rushfield.top:443?secu
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.169.75:22224?encryption=none&security=none&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20A2%20papa%20192364
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.169.75:22223?encryption=none&security=none&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20A2%20papa%20192363
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.169.75:22222?encryption=none&security=none&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20A2%20papa%20192362
-vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@143.246.195.157:8448?security=reality&encryption=none&pbk=ipT42Jd5c_HMbbi-x0Qt12BGl2lGfJuZ5Im87DMfNGI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.loopia.se&sid=497b9fa9b6050f45#%F0%9F%87%B8%F0%9F%87%AA%20A1%20papa%20192376
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.117:19999#%F0%9F%87%A8%F0%9F%87%AD%20A2%20papa%20191506
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@leviko-nl6758.shopingggg.ir:19999#%F0%9F%8C%90%20A1%20papa%20192382
